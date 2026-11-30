@@ -1,3 +1,7 @@
+
+//swap two numbers - swap using a third variable.
+
+
 #include <stdio.h>
 
 int main()
