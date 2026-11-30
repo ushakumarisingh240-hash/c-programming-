@@ -1,4 +1,4 @@
-\\swap two numbers - without third variables- using arithmetic operators
+  \\swap two numbers - without third variables- using arithmetic operators
 
 
 #include<stdio.h>
